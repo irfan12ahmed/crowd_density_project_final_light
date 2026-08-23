@@ -1,0 +1,12 @@
+train: C:/Users/ASUS/Downloads/crowd_project/dataset/train/images
+val: C:/Users/ASUS/Downloads/crowd_project/dataset/valid/images
+
+nc: 1
+names: ['people']
+
+roboflow:
+  workspace: people-detection-go62o
+  project: people_counting-vindd
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/people-detection-go62o/people_counting-vindd/dataset/1
